@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
-<rect width="1600" height="420" fill="#F2F0EB"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D92B2B">FIG 02.2 — MANTRA LOCKUP</text>
-<rect x="120" y="164" width="15" height="68" fill="#0D0D0D"/>
-<text textLength="530" lengthAdjust="spacingAndGlyphs" x="169" y="232" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">MONOLITHA</text>
-<text x="712" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" fill="#0D0D0D">®</text>
-<rect x="762" y="164" width="3" height="68" fill="#D92B2B"/>
-<text x="763" y="290" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#D92B2B" text-anchor="middle" font-weight="400">2 PT</text>
-<text x="800" y="224" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" letter-spacing="5.6" fill="#0D0D0D">IMMOVABLE.</text>
-<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8C8C8C" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
+<rect width="1600" height="420" fill="#0D0D0D"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="16" letter-spacing="2.0" fill="#D92B2B">FIG 02.2 — MANTRA LOCKUP</text>
+<rect x="288" y="155" width="24" height="110" fill="#F2F0EB"/>
+<text x="360" y="250" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="110" letter-spacing="-3" fill="#F2F0EB" text-anchor="start" font-weight="900">MONOLITHA</text>
+<rect x="1077" y="150" width="4" height="110" fill="#D92B2B"/>
+<text x="1117" y="235" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="46" letter-spacing="6" fill="#F2F0EB">IMMOVABLE.</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8C8C8C" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
 </svg>

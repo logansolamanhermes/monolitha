@@ -1,27 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
-<rect width="1600" height="700" fill="#F2F0EB"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D92B2B">FIG 09.1 — CO-BRAND LOCKUP</text>
-<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#0D0D0D" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
-<rect x="64" y="154" width="16" height="72" fill="#0D0D0D"/>
-<text textLength="530" lengthAdjust="spacingAndGlyphs" x="96" y="222" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">MONOLITHA</text>
-<text x="640" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#0D0D0D">®</text>
-<rect x="688" y="145" width="2" height="90" fill="#0D0D0D"/>
-<text x="689" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#8C8C8C" text-anchor="middle" font-weight="400">1 PT · 1 MONOLITH-HEIGHT</text>
-<rect x="738" y="160" width="70" height="70" fill="none" stroke="#0D0D0D" stroke-width="2"/>
-<text x="828" y="215" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">PARTNER</text>
-<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8C8C8C" text-anchor="start" font-weight="400">MONOLITHA AT 1.2X · PARTNER AT 1.0X · MONOLITHA FIRST, ALWAYS</text>
-<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#0D0D0D" text-anchor="start" font-weight="400">STACKED VARIANT — MONOLITHA TOP</text>
-<rect x="64" y="406" width="11" height="48" fill="#0D0D0D"/>
-<text x="88" y="446" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">MONOLITHA</text>
-<line x1="64" y1="480" x2="500" y2="480" stroke="#0D0D0D" stroke-width="1"/>
-<rect x="64" y="510" width="48" height="48" fill="none" stroke="#0D0D0D" stroke-width="2"/>
-<text x="130" y="544" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">PARTNER</text>
-<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#D92B2B" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
-<rect x="900" y="406" width="11" height="48" fill="#0D0D0D"/>
-<text x="924" y="446" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">MONOLITHA</text>
-<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#0D0D0D" stroke-width="2"/>
-<text x="1350" y="444" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">PARTNER</text>
-<line x1="880" y1="400" x2="1536" y2="580" stroke="#D92B2B" stroke-width="4"/>
-<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#D92B2B" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
-<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8C8C8C" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 MONOLITH-HEIGHT AROUND COMPOSITE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img">
+<rect width="1600" height="600" fill="#0D0D0D"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="16" letter-spacing="2.0" fill="#D92B2B">FIG 09.1 — CO-BRAND LOCKUP</text>
+<rect x="286" y="235" width="29" height="130" fill="#F2F0EB"/>
+<text x="380" y="340" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="110" letter-spacing="-3" fill="#F2F0EB" text-anchor="start" font-weight="900">MONOLITHA</text>
+<rect x="1097" y="180" width="4" height="240" fill="#D92B2B"/>
+<rect x="1177" y="220" width="420" height="160" fill="none" stroke="#8C8C8C" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="1387" y="290" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#8C8C8C" text-anchor="middle" font-weight="400">PARTNER</text>
+<text x="1387" y="320" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8C8C8C" text-anchor="middle" font-weight="400">LOCKUP HERE</text>
+<text x="64" y="540" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8C8C8C" text-anchor="start" font-weight="400">CO-BRAND · DIVIDER FULL CAP-HEIGHT · PARTNER NEVER ABOVE THE PORTAL</text>
 </svg>
