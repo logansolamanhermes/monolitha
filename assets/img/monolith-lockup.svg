@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
+<rect width="1600" height="500" fill="#F2F0EB"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D92B2B">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
+<rect x="120" y="86" width="1360" height="330" fill="none" stroke="#A8A49A" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="120" y="78" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#A8A49A" text-anchor="start" font-weight="400">CLEAR SPACE — 1 MONOLITH-HEIGHT</text>
+<rect x="160" y="197" width="24" height="108" fill="#0D0D0D"/>
+<text textLength="830" lengthAdjust="spacingAndGlyphs" x="238" y="305" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="150" letter-spacing="-3" fill="#0D0D0D" text-anchor="start" font-weight="700">MONOLITHA</text>
+<text x="1084" y="225" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" fill="#0D0D0D">®</text>
+<line x1="184" y1="345" x2="238" y2="345" stroke="#D92B2B" stroke-width="2"/><line x1="184" y1="339" x2="184" y2="351" stroke="#D92B2B" stroke-width="2"/><line x1="238" y1="339" x2="238" y2="351" stroke="#D92B2B" stroke-width="2"/>
+<text x="211" y="372" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#D92B2B" text-anchor="middle" font-weight="400">0.5X</text>
+<line x1="140" y1="197" x2="140" y2="305" stroke="#D92B2B" stroke-width="2"/><line x1="134" y1="197" x2="146" y2="197" stroke="#D92B2B" stroke-width="2"/><line x1="134" y1="305" x2="146" y2="305" stroke="#D92B2B" stroke-width="2"/>
+<text x="118" y="251" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#D92B2B" text-anchor="middle" transform="rotate(-90 118 251)">1.0X = MONOLITH HEIGHT</text>
+<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8C8C8C" text-anchor="start" font-weight="400">MONOLITH 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · MIN. 16 PX / 6 MM</text>
+</svg>
